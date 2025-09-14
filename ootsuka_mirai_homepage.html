@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>大塚 未来開拓農場</title>
+  <meta name="description" content="熊本の大地で畜産と農業を両立。地域と未来をつなぐ『大塚 未来開拓農場』の公式サイト。" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#f8faf6;
+      --accent:#2f6b3a;
+      --brown:#6b4a2a;
+      --text:#1d2b1f;
+      --muted:#6b6b6b;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0;font-family:'Noto Sans JP',system-ui,-apple-system,'Segoe UI',Roboto,'Hiragino Kaku Gothic ProN',Meiryo, sans-serif;background:var(--bg);color:var(--text);}
+    a{color:var(--accent);text-decoration:none}
+    header.site-header{background:#fff;border-bottom:1px solid #e6e6e6;position:sticky;top:0;z-index:40}
+    .container{max-width:1100px;margin:0 auto;padding:0 20px}
+
+    /* Nav */
+    .site-header .inner{display:flex;align-items:center;justify-content:space-between;padding:14px 0}
+    .brand{display:flex;align-items:center;gap:12px}
+    .brand .logo{width:46px;height:46px;border-radius:6px;background:linear-gradient(180deg,#e6f3e8,#cfe6cf);display:flex;align-items:center;justify-content:center;font-weight:700;color:var(--accent)}
+    nav.main-nav ul{display:flex;gap:16px;list-style:none;margin:0;padding:0}
+    nav.main-nav a{font-weight:600}
+
+    /* Hero */
+    .hero{position:relative;min-height:56vh;display:grid;align-items:center;margin-bottom:28px}
+    .hero .hero-bg{position:absolute;inset:0;background-size:cover;background-position:center;filter:contrast(0.9) saturate(0.95)}
+    .hero .overlay{position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,20,10,0.18),rgba(12,20,10,0.4))}
+    .hero .hero-content{position:relative;z-index:10;color:#fff;padding:40px 20px}
+    .lead{max-width:760px;background:rgba(0,0,0,0.18);padding:20px;border-radius:8px}
+    .lead h1{margin:0 0 12px;font-size:clamp(26px,4.6vw,40px);line-height:1.05}
+    .lead p{margin:0;font-size:16px;line-height:1.8}
+    .cta{margin-top:16px;display:flex;gap:12px}
+    .btn{background:var(--accent);color:#fff;padding:10px 16px;border-radius:8px;font-weight:700}
+    .btn.secondary{background:transparent;border:2px solid rgba(255,255,255,0.18)}
+
+    /* Section */
+    section{padding:36px 0}
+    h2.section-title{font-size:20px;margin:0 0 14px}
+    .profile-grid{display:grid;grid-template-columns:1fr 380px;gap:28px;align-items:start}
+    .profile-card{background:#fff;padding:20px;border-radius:10px;box-shadow:0 6px 18px rgba(12,20,10,0.04)}
+    .profile-card p{color:var(--muted);line-height:1.9}
+
+    /* Activities */
+    .activities-grid{display:grid;grid-template-columns:1fr 380px;gap:24px}
+    .media-embed{background:#fff;padding:16px;border-radius:10px}
+    .sns-list{display:flex;gap:8px;flex-wrap:wrap}
+    .sns-list a{display:inline-block;padding:8px 12px;border-radius:8px;background:#fff;border:1px solid #eee}
+
+    /* Contact */
+    .contact-form{background:#fff;padding:18px;border-radius:10px}
+    .form-row{display:flex;gap:12px}
+    .form-row .col{flex:1}
+    input[type=text],input[type=email],textarea{width:100%;padding:10px;border-radius:8px;border:1px solid #e6e6e6;font-size:14px}
+    textarea{min-height:120px;resize:vertical}
+    .form-actions{margin-top:12px}
+
+    footer.site-footer{padding:24px 0;background:transparent;border-top:1px solid #eaeaea;margin-top:28px}
+    .footer-inner{display:flex;align-items:center;justify-content:space-between;gap:12px}
+
+    /* Responsive */
+    @media (max-width:880px){
+      .profile-grid,.activities-grid{grid-template-columns:1fr}
+      nav.main-nav ul{display:none}
+      .lead{padding:16px}
+    }
+    @media (max-width:520px){
+      .lead p{font-size:15px}
+      .brand .logo{width:40px;height:40px}
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container inner">
+      <div class="brand">
+        <div class="logo" aria-hidden="true">未来</div>
+        <div>
+          <div style="font-weight:700">大塚 未来開拓農場</div>
+          <div style="font-size:12px;color:var(--muted)">熊本</div>
+        </div>
+      </div>
+      <nav class="main-nav" aria-label="主要メニュー">
+        <ul>
+          <li><a href="#hero">トップ</a></li>
+          <li><a href="#profile">プロフィール</a></li>
+          <li><a href="#activities">活動報告</a></li>
+          <li><a href="#contact">お問い合わせ</a></li>
+          <li><a href="#media">メディア</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <main>
+    <section id="hero" class="hero">
+      <div class="hero-bg" style="background-image:url('images/hero-placeholder.jpg')" role="img" aria-label="トラクターと畑の写真">
+        <!-- Replace 'images/hero-placeholder.jpg' with an X post image or preferred photo -->
+      </div>
+      <div class="overlay"></div>
+      <div class="container hero-content">
+        <div class="lead">
+          <h1>農業は未来をひらく力</h1>
+          <p>
+            大塚 未来開拓農場は、熊本の大地に根ざし、作物と畜産を育てています。
+            農業は単なる食の生産にとどまらず、地域の暮らしと伝統を守る大切な営みです。
+            私たちは自然の恵みを大切にしながら、安心して食べられるものを届け、未来につなげていきます。
+          </p>
+          <div class="cta">
+            <a class="btn" href="#contact">見学・お問い合わせ</a>
+            <a class="btn secondary" href="#activities">活動報告を見る</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROFILE -->
+    <section id="profile">
+      <div class="container">
+        <h2 class="section-title">大塚 未来開拓農場について</h2>
+        <div class="profile-grid">
+          <div class="profile-card">
+            <p>
+              大塚 未来開拓農場は、熊本の自然豊かな環境の中で、畜産と農業を両立させながら営んでいます。
+              日々の仕事は早朝から夜まで続き、牛たちや作物の世話に追われることも少なくありません。
+            </p>
+            <p>
+              それでも私たちは、農業を単なる“産業”ではなく、暮らしを支え、地域を守り、
+              国を形づくる基盤だと考えています。「農業は国防」という言葉に込めた思いは、
+              食と伝統を未来へ受け渡す決意そのものです。
+            </p>
+            <p>
+              安全でおいしい農産物を届けることはもちろん、地域の人びとと共に歩み、
+              次の世代に誇れる農業を残していくこと。それが私たちの使命であり、未来をひらく農業への挑戦です。
+            </p>
+          </div>
+
+          <aside>
+            <div style="background:#fff;padding:18px;border-radius:10px;box-shadow:0 6px 18px rgba(12,20,10,0.04)">
+              <h3 style="margin-top:0">運営</h3>
+              <p style="margin:0;color:var(--muted)">大塚 未来開拓農場（代表：大塚 健太）</p>
+              <p style="margin:8px 0 0;color:var(--muted)">所在地：熊本県</p>
+              <p style="margin:8px 0 0;color:var(--muted)">業務：畜産・農作物栽培・地域活動</p>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ACTIVITIES -->
+    <section id="activities">
+      <div class="container">
+        <h2 class="section-title">日々の記録と挑戦</h2>
+        <div class="activities-grid">
+          <div>
+            <div class="media-embed">
+              <h3 style="margin-top:0">最新の投稿</h3>
+              <p style="color:var(--muted)">圃場の様子や作業風景を写真と動画で紹介しています。以下のSNSや動画で、現場の“いま”をお確かめください。</p>
+              <!-- Example Instagram embed (replace with real embed or feed) -->
+              <div style="margin-top:14px">
+                <img src="images/insta-placeholder.jpg" alt="Instagram 投稿のサムネイル" style="width:100%;border-radius:8px;">
+              </div>
+              <div style="margin-top:12px;display:flex;gap:8px;flex-wrap:wrap">
+                <a class="sns" href="#" aria-label="Instagram へ">Instagram を見る</a>
+                <a class="sns" href="#" aria-label="YouTube へ">YouTube を見る</a>
+                <a class="sns" href="#" aria-label="X へ">X（旧Twitter）を見る</a>
+              </div>
+            </div>
+
+            <div class="media-embed" style="margin-top:16px">
+              <h3 style="margin-top:0">おすすめ動画</h3>
+              <!-- Replace the src below with the farm's actual YouTube embed URL -->
+              <div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;border-radius:8px">
+                <iframe src="https://www.youtube.com/embed/VIDEO_ID" title="YouTube video" style="position:absolute;inset:0;width:100%;height:100%;border:0" allowfullscreen></iframe>
+              </div>
+            </div>
+
+          </div>
+
+          <aside>
+            <div style="background:#fff;padding:16px;border-radius:10px">
+              <h4 style="margin-top:0">SNS</h4>
+              <div class="sns-list">
+                <a href="https://twitter.com/kentani_0222" target="_blank" rel="noopener noreferrer">X（旧Twitter）</a>
+                <a href="#" target="_blank" rel="noopener noreferrer">Instagram</a>
+                <a href="#" target="_blank" rel="noopener noreferrer">YouTube</a>
+              </div>
+              <p style="color:var(--muted);margin-top:12px">※ 外部リンクは新しいタブで開きます。</p>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+      <div class="container">
+        <h2 class="section-title">お問い合わせ</h2>
+        <div class="profile-grid">
+          <div class="contact-form">
+            <form id="contactForm" action="#" method="post" onsubmit="handleSubmit(event)">
+              <div class="form-row">
+                <div class="col">
+                  <label for="name">お名前</label>
+                  <input id="name" name="name" type="text" required placeholder="田中 太郎">
+                </div>
+                <div class="col">
+                  <label for="email">メールアドレス</label>
+                  <input id="email" name="email" type="email" required placeholder="name@example.com">
+                </div>
+              </div>
+
+              <div style="margin-top:10px">
+                <label for="subject">件名</label>
+                <input id="subject" name="subject" type="text" placeholder="例：見学の申し込み">
+              </div>
+
+              <div style="margin-top:10px">
+                <label for="message">お問い合わせ内容</label>
+                <textarea id="message" name="message" placeholder="ご用件をお書きください" required></textarea>
+              </div>
+
+              <div class="form-actions">
+                <button class="btn" type="submit">送信する</button>
+              </div>
+            </form>
+            <p id="formMessage" style="margin-top:10px;color:var(--muted);font-size:14px"></p>
+          </div>
+
+          <aside>
+            <div class="profile-card">
+              <h4 style="margin-top:0">見学・取材について</h4>
+              <p style="color:var(--muted)">見学や取材のご希望は事前にご連絡ください。作業中のため対応が難しい時間帯がございます。日程調整のうえご案内いたします。</p>
+              <p style="margin-top:8px;color:var(--muted)"><strong>代表：</strong>大塚 健太<br><strong>所在地：</strong>熊本県（詳細はお問い合わせください）</p>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div style="font-size:14px">© 大塚 未来開拓農場</div>
+      <div style="font-size:14px;color:var(--muted)">SNSで活動を発信中 — ご支援ありがとうございます</div>
+    </div>
+  </footer>
+
+  <script>
+    function handleSubmit(e){
+      e.preventDefault();
+      // This is a demo submission handler. Replace with real endpoint or mail service.
+      const name = document.getElementById('name').value;
+      document.getElementById('formMessage').textContent = name + ' さん、メッセージを受け付けました（デモ）。';
+      e.target.reset();
+    }
+  </script>
+</body>
+</html>
